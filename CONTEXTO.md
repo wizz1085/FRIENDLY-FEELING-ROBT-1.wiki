@@ -1,2 +1,6 @@
 ## PROBLEMATICA
-La soledad junto con otros factores es una de los principales contribuyentes a problemas de salud mental como lo pueden ser la Depresión, la ansiedad, estrés crónico, transtornos del sueño, entre otros. Se estima que en Colombia al Rededor de un 20% de la población sufre de algún problema de salud mental además de que una encuesta realizada por es Ministerio De Salud y Protección Social reveló que el 66% de los Colombianos han enfrentado algún problema de salud mental en algún momento de su vida 
+La soledad junto con otros factores es una de los principales contribuyentes a problemas de salud mental como lo pueden ser la Depresión, la ansiedad, estrés crónico, transtornos del sueño, entre otros. Se estima que en Colombia al Rededor de un 20% de la población sufre de algún problema de salud mental además de que una encuesta realizada por es Ministerio De Salud y Protección Social reveló que el 66% de los Colombianos han enfrentado algún problema de salud mental en algún momento de su vida.
+## OBJETIVOS
+* Proveer apoyo emocional mediante un dispositivo que reacciona positivamente a estímulos y comandos.
+* Crear una experiencia positiva y útil para el usuario mejorar el estado de ánimo del usuario.
+* Facilitar la integración de la tecnología robótica en la vida cotidiana
