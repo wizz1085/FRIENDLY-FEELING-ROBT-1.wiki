@@ -1,3 +1,11 @@
+## CODIGO GENERAL
+
+https://github.com/wizz1085/FRIENDLY-FEELING-ROBT-1/blob/main/C%C3%96DIGO%20GENERAL
+
 ## CODIGO BLUETOOTH
 
-## CODIGO DE LA APP
+https://github.com/wizz1085/FRIENDLY-FEELING-ROBT-1/blob/main/CODIGO
+
+## CÓDIGO DE AUDIO 
+
+https://github.com/wizz1085/FRIENDLY-FEELING-ROBT-1/blob/main/C%C3%93DIGO%20DE%20AUDIO
