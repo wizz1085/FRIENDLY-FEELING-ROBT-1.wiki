@@ -3,8 +3,8 @@ La soledad junto con otros factores es una de los principales contribuyentes a p
 ## OBJETIVOS
 * Proveer apoyo emocional mediante un dispositivo que reacciona positivamente a estímulos y comandos.
 * Crear una experiencia positiva y útil para el usuario mejorar el estado de ánimo del usuario.
-* Facilitar la integración de la tecnología robótica en la vida cotidiana
+* Facilitar la integración de la tecnología robótica en la vida cotidiana.
 ## ALCANCE 
-El alcance del proyecto es diseñar y elaborar un robot amigable que sirva de compañía para el usuario, el cual podrá controlarse desde una aplicación en el teléfono que se comunicará con el microcontrolador ESP32 que llevará el robot, se espera que el robot pueda interactuar con el usuario moviéndose, reproduciendo sonidos, música y que reaccione a gestos como aplausos 
+El alcance del proyecto es diseñar y elaborar un robot amigable que sirva de compañía para el usuario, el cual podrá controlarse desde una aplicación en el teléfono que se comunicará con el microcontrolador ESP32 que llevará el robot, se espera que el robot pueda interactuar con el usuario moviéndose, reproduciendo sonidos, música y que reaccione a gestos como aplausos.
 ## CRONOGRAMA
 ![image](https://github.com/user-attachments/assets/da12b7ba-d4bd-4904-ab08-edd2191e5d3f)
